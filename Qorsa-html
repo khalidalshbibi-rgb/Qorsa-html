@@ -1,0 +1,83 @@
+ <!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a2a5e">
+<meta name="color-scheme" content="dark light">
+<title>قرصه — مينيو الكوكيز والكيك</title>
+<meta property="og:title" content="قرصه — مينيو الكوكيز والكيك">
+<meta property="og:description" content="قائمة الأصناف: الخضرا - بستاشيو 0.5 ريال، شوكلت بلجيكي 0.5 ريال، شوكلت بالحليب 0.5 ريال، لوتس 0.5 ريال، كندر 0.5 ريال، أوريو 0.5 ريال، مكس شوكلت مع أوريو 0.5 ريال">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='8' fill='%230a2a5e'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--navy:#0a2a5e;
+--navy-2:#001f3f;
+--gold:#d4af37;
+--ink:#0b132b;
+--bg:#f7f9fc;
+}
+html{font-family:'Tajawal', 'Noto Kufi Arabic', system-ui, sans-serif;scroll-behavior:smooth;}
+body{margin:0;padding:0;background:linear-gradient(180deg,var(--navy) 0%,var(--bg) 100%);color:var(--ink);line-height:1.5;font-size:16px;}
+header{padding:1rem;text-align:center;position:relative;}
+header h1{margin:0;font-size:2.5rem;font-weight:700;}
+.badge-order{position:absolute;top:1rem;left:1rem;padding:0.5rem 1rem;background:linear-gradient(45deg,var(--navy),var(--gold));border-radius:12px;color:#fff;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,0.2);}
+h2{text-align:center;margin:1rem 0;font-weight:500;}
+.menu{display:grid;grid-template-columns:1fr;gap:1rem;padding:0 1rem;}
+@media(min-width:600px){.menu{grid-template-columns:1fr 1fr;}}
+@media(min-width:960px){.menu{grid-template-columns:1fr 1fr 1fr;}}
+.menu-card{background:#fff;border-radius:12px;padding:1rem;position:relative;box-shadow:0 2px 6px rgba(0,0,0,0.15);}
+.menu-card .price-badge{position:absolute;top:0.5rem;left:0.5rem;background:var(--gold);color:#000;border-radius:50%;width:2.5rem;height:2.5rem;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.9rem;}
+.contact{padding:1rem;text-align:center;margin-top:2rem;}
+.contact p{margin:0.3rem 0;}
+.sticky-bar{position:fixed;bottom:0;left:0;width:100%;display:flex;justify-content:space-around;background:var(--navy-2);padding:0.5rem 0;z-index:1000;}
+.sticky-bar a{flex:1;margin:0 0.3rem;padding:0.6rem 0;border-radius:8px;color:#fff;text-decoration:none;text-align:center;font-weight:700;display:flex;align-items:center;justify-content:center;gap:0.3rem;transition:0.2s;}
+.sticky-bar a:hover{opacity:0.85;}
+.qr-section{padding:1rem;text-align:center;margin-top:1rem;}
+.qr-section p{margin:0.3rem 0;}
+</style>
+</head>
+<body data-order-number="15234"><!--❶ هنا تغيّر رقم الطلب-->
+<header>
+<h1>قرصه</h1>
+<div class="badge-order">رقم الطلب: <span id="order-number">15234</span></div>
+</header>
+<h2>🍪 مينيو الكوكيز والكيك</h2>
+<section class="menu">
+<!--❸ هنا قالب إضافة صنف جديد-->
+<div class="menu-card"><div class="price-badge">0.5</div>الخضرا - بستاشيو</div>
+<div class="menu-card"><div class="price-badge">0.5</div>شوكلت بلجيكي</div>
+<div class="menu-card"><div class="price-badge">0.5</div>شوكلت بالحليب</div>
+<div class="menu-card"><div class="price-badge">0.5</div>لوتس</div>
+<div class="menu-card"><div class="price-badge">0.5</div>كندر</div>
+<div class="menu-card"><div class="price-badge">0.5</div>أوريو</div>
+<div class="menu-card"><div class="price-badge">0.5</div>مكس شوكلت مع أوريو</div>
+<p style="text-align:center;margin-top:1rem;font-weight:500;">الأسعار بالريال</p>
+</section>
+<section class="contact">
+<p>📌 للتواصل</p>
+<p>امسح الكود للتواصل معنا</p>
+<p>واتساب: 76952818</p><!--❷ هنا تغيّر رقم الواتساب/رمز الدولة-->
+<p>إنستغرام: qors.s</p>
+<div class="qr-section" id="qr"></div>
+</section>
+<div class="sticky-bar">
+<a href="#" id="wa-link" aria-label="واتساب" style="background:#25D366;border:1px solid var(--navy)">📱 واتساب</a>
+<a href="tel:+96876952818" aria-label="اتصال" style="background:#007bff">☎️ اتصال</a>
+<a href="https://instagram.com/qors.s" target="_blank" aria-label="إنستغرام" style="background:#E1306C">📸 إنستغرام</a>
+</div>
+<script>
+//❹ تعديل نص رسالة واتساب مسبق
+const orderNumber=document.body.dataset.orderNumber;
+document.getElementById('order-number').textContent=orderNumber;
+const waNumber="96876952818";//❷ هنا تغيّر رقم الواتساب/رمز الدولة
+const waLink=document.getElementById('wa-link');
+waLink.href=`https://wa.me/${waNumber}?text=مرحباً%20قرصه!%20أرغب%20في%20الطلب%20رقم%20${orderNumber}`;
+// QR ثابت
+document.getElementById('qr').innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 100 100"><rect width="100" height="100" fill="#fff"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="8" font-family="monospace">WA QR</text></svg>`;
+</script>
+</body>
+</html>
